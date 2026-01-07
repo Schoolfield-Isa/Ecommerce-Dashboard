@@ -1,0 +1,8 @@
+{
+  "name": "E-Commerce Intelligence Dashboard",
+  "description": "A production-grade enterprise sales performance dashboard providing real-time visibility into sales, marketing, and customer metrics with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
